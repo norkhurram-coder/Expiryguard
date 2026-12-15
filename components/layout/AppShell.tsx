@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { roleLabel } from "@/lib/constants";
 import LogoutButton from "./LogoutButton";
+import HelpChatbot from "./HelpChatbot";
 
 const MAIN_LINKS = [
   { href: "/", label: "Dashboard", icon: "📊" },
@@ -104,6 +105,7 @@ export default function AppShell({ fullName, role, children }: Props) {
 
         <main className="flex-1 p-4 sm:p-6 lg:p-8">{children}</main>
       </div>
+      <HelpChatbot />
     </div>
   );
 }
